@@ -399,7 +399,7 @@ class FacultySeeder extends Seeder
             // ── CHEMISTRY DEPARTMENT ───────────────────────────────────────────────
             [
                 'name'             => 'Dr. Vikas B. Suryawanshi',
-                'designation'      => 'Professor & Vice Principal',
+                'designation'      => 'Professor & I/c Principal',
                 'department'       => 'chemistry',
                 'qualification'    => 'M.Sc., M.Phil., B.Ed., Ph.D.',
                 'specialization'   => 'Chemistry',
