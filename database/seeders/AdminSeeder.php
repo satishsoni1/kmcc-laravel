@@ -28,7 +28,7 @@ class AdminSeeder extends Seeder
             ['key' => 'college_motto',       'value' => 'TEJ • GATI • SHAKTI',                               'type' => 'text',     'label' => 'College Motto',         'group' => 'general'],
             ['key' => 'naac_grade',          'value' => "NAAC Reaccredited 'B+' Grade (3rd Cycle)",          'type' => 'text',     'label' => 'NAAC Status',           'group' => 'general'],
             ['key' => 'established_year',    'value' => '1979',                                              'type' => 'text',     'label' => 'Established Year',      'group' => 'general'],
-            ['key' => 'principal_name',      'value' => 'Dr. Dayanand Prabhu Gaikwad',                       'type' => 'text',     'label' => 'Principal Name',        'group' => 'general'],
+            ['key' => 'principal_name',      'value' => 'Prof. Dr. Vikas B. Suryawanshi',                       'type' => 'text',     'label' => 'Principal Name',        'group' => 'general'],
             ['key' => 'chairman_name',       'value' => 'Shri. Santosh Gurunath Jangam',                     'type' => 'text',     'label' => 'Chairman Name',         'group' => 'general'],
             ['key' => 'phone',               'value' => '95116 16009',                                       'type' => 'text',     'label' => 'Phone Number',          'group' => 'contact'],
             ['key' => 'email',               'value' => 'college_kmc@yahoo.co.in',                           'type' => 'text',     'label' => 'Email Address',         'group' => 'contact'],

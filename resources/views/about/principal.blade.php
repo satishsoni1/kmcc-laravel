@@ -21,8 +21,10 @@
                         </div>
                     </div>
                     <div class="text-center sm:text-left">
-                        <h2 class="text-2xl font-bold mb-1" style="color: var(--kmc-navy);">Dr. Makarand S. Wazal</h2>
-                        <p class="text-base font-semibold mb-1" style="color: var(--kmc-crimson);">Principal</p>
+                        <h2 class="text-2xl font-bold mb-1" style="color: var(--kmc-navy);">Prof. Dr. Vikas B. Suryawanshi</h2>
+                        <p class="text-lg font-semibold mb-1" style="color: var(--kmc-navy);">प्रा. डॉ. विकास बी. सूर्यवंशी</p>
+                        <p class="text-base font-semibold mb-1" style="color: var(--kmc-crimson);">I/c Principal <span class="text-gray-500 font-normal">(प्रभारी प्राचार्य)</span></p>
+                        <p class="text-sm text-gray-500 mb-1">M. Sc., M. Phil., B. Ed., Ph. D.</p>
                         <p class="text-sm text-gray-600 mb-3">K.M.C. College of Arts, Commerce and Science, Khopoli</p>
                         
                     </div>
@@ -79,8 +81,8 @@ I extend my best wishes to all students for their bright and successful future.
                         <i class="fas fa-signature"></i>
                     </div>
                     <div>
-                        <p class="font-bold text-gray-800">Dr. Makarand S. Wazal</p>
-                        <p class="text-sm text-gray-500">Principal, K.M.C. College of Arts, Commerce and Science, Khopoli</p>
+                        <p class="font-bold text-gray-800">Prof. Dr. Vikas B. Suryawanshi</p>
+                        <p class="text-sm text-gray-500">I/c Principal, K.M.C. College of Arts, Commerce and Science, Khopoli</p>
                     </div>
                 </div>
             </div>

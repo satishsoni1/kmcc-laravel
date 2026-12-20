@@ -13,9 +13,8 @@
                 <h3 class="font-bold mb-3" style="color:var(--kmc-navy);">Composition</h3>
                 @php
                 $staticMembers = [
-                    ['Dr. Makarand Wazal',       'Chairman'],
+                    ['Prof. Dr. Vikas B. Suryawanshi', 'Chairman'],
                     ['Mr. Dilip Porwal',         'Member'],
-                    ['Dr. V. B. Suryawanshi',    'Member'],
                     ['Dr. A. A. Nagargoje',      'Member'],
                     ['Dr. V. R. Gandal',         'Member'],
                     ['Mr. D. S. Navale',         'Member'],

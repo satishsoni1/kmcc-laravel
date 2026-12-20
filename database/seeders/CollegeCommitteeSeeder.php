@@ -162,7 +162,7 @@ class CollegeCommitteeSeeder extends Seeder
             [
                 'name'      => 'Library Committee',
                 'sort'      => 80,
-                'chairman'  => 'Dr. D. P. Gaikwad',
+                'chairman'  => 'Prof. Dr. Vikas B. Suryawanshi',
                 'secretary' => 'Mr. C. S. Sonawane (Librarian)',
                 'members'   => [
                     'Dr. A. B. Patil', 'Dr. B. M. Nannaware', 'Dr. S. P. Panchgalle',
@@ -172,9 +172,9 @@ class CollegeCommitteeSeeder extends Seeder
             [
                 'name'    => 'Purchase Committee',
                 'sort'    => 90,
-                'chairman'=> 'Dr. D. P. Gaikwad',
+                'chairman'=> 'Prof. Dr. Vikas B. Suryawanshi',
                 'members' => [
-                    'Mr. Dilip Porwal', 'Dr. V. B. Suryawanshi', 'Dr. A. A. Nagargoje',
+                    'Mr. Dilip Porwal', 'Dr. A. A. Nagargoje',
                     'Dr. V. R. Gandal', 'Mr. D. S. Navale', 'Mr. Kiran Papal',
                 ],
             ],
@@ -190,9 +190,9 @@ class CollegeCommitteeSeeder extends Seeder
             [
                 'name'    => 'Office Administration & Academic Supervision Committee',
                 'sort'    => 110,
-                'chairman'=> 'Dr. D. P. Gaikwad',
+                'chairman'=> 'Prof. Dr. Vikas B. Suryawanshi',
                 'members' => [
-                    'Dr. V. R. Gandal', 'Dr. V. B. Suryawanshi', 'Dr. B. M. Nannaware',
+                    'Dr. V. R. Gandal', 'Dr. B. M. Nannaware',
                     'Dr. A. A. Nagargoje', 'Shri. D. S. Nawale', 'Shri. Shinde Kiran',
                 ],
             ],
