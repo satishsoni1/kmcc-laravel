@@ -88,14 +88,14 @@ class DepartmentController extends Controller
         ]);
     }
 
-    private function linesToJson(?string $text): ?string
+    private function linesToJson(?string $text): ?array
     {
         if (! $text) return null;
         $lines = array_values(array_filter(array_map('trim', explode("\n", $text))));
-        return $lines ? json_encode($lines) : null;
+        return $lines ?: null;
     }
 
-    private function parseProgrammes(array $programmes): ?string
+    private function parseProgrammes(array $programmes): ?array
     {
         $clean = array_filter($programmes, fn($p) => ! empty(trim($p['subject'] ?? '')));
         $rows  = array_values(array_map(function ($p) {
@@ -106,6 +106,6 @@ class DepartmentController extends Controller
                 'credits' => isset($p['credits']) && $p['credits'] !== '' ? (int) $p['credits'] : null,
             ];
         }, $clean));
-        return $rows ? json_encode($rows) : null;
+        return $rows ?: null;
     }
 }
